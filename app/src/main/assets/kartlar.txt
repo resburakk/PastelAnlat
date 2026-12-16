@@ -1,0 +1,500 @@
+Simit|susam|çay|halka|fırın|kahvaltı
+Çay|demlik|bardak|şeker|içmek|Rize
+Vapur|deniz|iskele|martı|İstanbul|gemi
+Martı|kuş|deniz|uçmak|simit|beyaz
+Kahvaltı|sabah|peynir|zeytin|yumurta|yemek
+Lokum|tatlı|şeker|pudra|Türk|kahve
+Baklava|şerbet|tatlı|fıstık|yufka|bayram
+Kebap|et|şiş|mangal|Adana|yemek
+Döner|et|ekmek|dürüm|tavuk|çevirmek
+Pide|fırın|kıyma|hamur|Karadeniz|peynir
+Lahmacun|kıyma|ince|hamur|limon|maydanoz
+Mantı|yoğurt|hamur|Kayseri|kıyma|sarımsak
+Börek|yufka|peynir|fırın|hamur|ıspanak
+Ayran|yoğurt|su|tuz|içecek|köpük
+Dondurma|soğuk|külah|yaz|tatlı|Maraş
+Pilav|pirinç|tereyağı|tencere|yemek|nohut
+Çorba|kaşık|mercimek|sıcak|kase|içmek
+Salata|marul|domates|sebze|zeytinyağı|limon
+Köfte|kıyma|ızgara|et|yuvarlak|ekmek
+Sucuk|et|baharat|yumurta|kahvaltı|kasap
+Zeytin|siyah|yeşil|ağaç|yağ|kahvaltı
+Peynir|beyaz|kaşar|süt|kahvaltı|tost
+Bal|arı|petek|tatlı|kahvaltı|kovan
+Reçel|meyve|kavanoz|kahvaltı|şeker|çilek
+Yumurta|tavuk|kahvaltı|haşlama|sarısı|omlet
+Ekmek|fırın|un|somun|dilim|kahvaltı
+Tost|ekmek|peynir|makine|sıcak|kahvaltı
+Hamburger|köfte|ekmek|patates|fast food|ketçap
+Pizza|İtalyan|hamur|peynir|dilim|fırın
+Makarna|spagetti|sos|haşlamak|İtalyan|domates
+Patates|kızartma|cips|toprak|püre|sebze
+Domates|kırmızı|salata|sebze|salça|bahçe
+Salatalık|yeşil|cacık|sebze|turşu|hıyar
+Karpuz|yaz|kırmızı|çekirdek|meyve|kavun
+Kavun|yaz|sarı|meyve|karpuz|tatlı
+Muz|sarı|maymun|meyve|kabuk|tropik
+Elma|meyve|kırmızı|ağaç|yeşil|ısırmak
+Portakal|turuncu|meyve|suyu|C vitamini|narenciye
+Çilek|kırmızı|meyve|tarla|reçel|bahar
+Kiraz|kırmızı|meyve|ağaç|çekirdek|yaz
+Üzüm|salkım|bağ|meyve|şarap|pekmez
+Nar|kırmızı|tane|meyve|ekşi|sonbahar
+İncir|meyve|Aydın|kuru|tatlı|ağaç
+Fındık|Karadeniz|kabuk|kuruyemiş|Giresun|çikolata
+Ceviz|kabuk|kuruyemiş|beyin|ağaç|sert
+Fıstık|Antep|yeşil|baklava|kuruyemiş|kabuk
+Mısır|patlamış|sarı|koçan|tarla|sinema
+Limon|ekşi|sarı|meyve|sıkmak|narenciye
+Sarımsak|koku|diş|yemek|cacık|soğan
+Soğan|ağlamak|sebze|halka|yemek|kesmek
+Biber|acı|yeşil|kırmızı|dolma|sebze
+Patlıcan|mor|sebze|karnıyarık|kebap|közleme
+Havuç|turuncu|tavşan|sebze|göz|toprak
+Çikolata|kakao|tatlı|sütlü|bitter|kalp
+Pasta|doğum günü|mum|krema|kek|dilim
+Kek|fırın|un|yumurta|tatlı|dilim
+Kurabiye|fırın|un|tereyağı|tatlı|kutu
+Şeker|tatlı|çay|beyaz|küp|pancar
+Tuz|beyaz|yemek|deniz|lezzet|sofra
+Kahve|Türk|fincan|köpük|telve|fal
+Fincan|kahve|tabak|içmek|çay|porselen
+Çatal|bıçak|kaşık|yemek|sofra|metal
+Bıçak|kesmek|keskin|mutfak|çatal|ekmek
+Kaşık|çorba|çatal|tatlı|yemek|metal
+Tabak|yemek|sofra|porselen|bulaşık|kırılmak
+Tencere|yemek|ocak|kapak|pişirmek|mutfak
+Tava|kızartmak|yağ|ocak|yumurta|mutfak
+Buzdolabı|soğuk|mutfak|dondurucu|yiyecek|kapı
+Fırın|pişirmek|sıcak|ekmek|mutfak|ısı
+Ocak|mutfak|pişirmek|ateş|tencere|gaz
+Çaydanlık|çay|demlik|kaynamak|su|ocak
+Bulaşık|yıkamak|tabak|makine|deterjan|mutfak
+Sofra|yemek|masa|tabak|aile|kurmak
+Masa|sandalye|ahşap|yemek|ayak|çalışmak
+Sandalye|oturmak|masa|ayak|tahta|koltuk
+Koltuk|oturmak|salon|kanepe|rahat|televizyon
+Yatak|uyumak|yastık|yorgan|oda|çarşaf
+Yastık|baş|uyumak|yatak|yumuşak|kılıf
+Yorgan|yatak|kış|sıcak|örtü|uyumak
+Halı|yer|dokuma|kilim|desen|salon
+Perde|pencere|kumaş|güneş|kapatmak|ev
+Pencere|cam|ev|açmak|perde|manzara
+Kapı|açmak|kapatmak|anahtar|kilit|zil
+Anahtar|kapı|kilit|açmak|araba|cep
+Merdiven|basamak|çıkmak|kat|asansör|inmek
+Asansör|kat|bina|düğme|merdiven|yukarı
+Balkon|ev|çiçek|dışarı|apartman|çay
+Bahçe|çiçek|ağaç|çim|ev|sulamak
+Çiçek|bahçe|koku|gül|vazo|bahar
+Gül|çiçek|kırmızı|diken|sevgili|koku
+Lale|çiçek|İstanbul|Hollanda|bahar|soğan
+Papatya|çiçek|beyaz|sarı|seviyor|sevmiyor
+Ağaç|yaprak|dal|orman|gövde|kök
+Yaprak|ağaç|yeşil|sonbahar|dal|düşmek
+Orman|ağaç|yeşil|hayvan|kamp|doğa
+Deniz|mavi|su|dalga|tuzlu|yüzmek
+Plaj|kum|deniz|güneş|şemsiye|tatil
+Kum|plaj|sahil|çöl|tane|kale
+Dalga|deniz|köpük|sörf|kıyı|rüzgar
+Güneş|sıcak|sarı|gökyüzü|yaz|ışık
+Ay|gece|hilal|gökyüzü|yıldız|dünya
+Yıldız|gece|gökyüzü|parlak|kayan|uzay
+Bulut|gökyüzü|beyaz|yağmur|pamuk|gri
+Yağmur|su|şemsiye|bulut|ıslak|damla
+Kar|beyaz|kış|soğuk|tane|kayak
+Şimşek|yıldırım|gök gürültüsü|fırtına|ışık|elektrik
+Gökkuşağı|renk|yağmur|güneş|yedi|kemer
+Rüzgar|esmek|hava|fırtına|uçurtma|serin
+Fırtına|rüzgar|yağmur|şimşek|deniz|şiddetli
+Sis|görüş|beyaz|sabah|bulanık|hava
+Deprem|sallanmak|fay|yer|şiddet|bina
+Volkan|lav|dağ|patlama|kül|ateş
+Dağ|zirve|tırmanmak|yüksek|kar|tepe
+Göl|su|tatlı|ördek|kıyı|Van
+Nehir|akmak|su|köprü|Fırat|ırmak
+Şelale|su|akmak|yüksek|düşmek|doğa
+Ada|deniz|kara|vapur|etrafı|kıyı
+Çöl|kum|sıcak|deve|vaha|susuz
+Mağara|karanlık|kaya|yarasa|dağ|oyuk
+Kedi|miyav|tüy|bıyık|evcil|fare
+Köpek|havlamak|kemik|sadık|tasma|evcil
+Kuş|uçmak|kanat|yuva|ötmek|tüy
+Balık|su|yüzmek|deniz|pul|olta
+Tavuk|yumurta|horoz|gıdak|kümes|civciv
+Horoz|ötmek|sabah|tavuk|ibik|kümes
+İnek|süt|möö|çiftlik|boynuz|ahır
+Koyun|yün|kuzu|meee|çoban|sürü
+Keçi|süt|boynuz|dağ|meee|sakal
+At|koşmak|eyer|nal|kişnemek|binmek
+Eşek|anırmak|yük|kulak|inatçı|katır
+Deve|çöl|hörgüç|kum|kervan|susuz
+Fil|hortum|büyük|kulak|Afrika|gri
+Aslan|kral|yele|orman|kükremek|kedi
+Kaplan|çizgili|turuncu|kedi|vahşi|orman
+Zürafa|uzun|boyun|benekli|Afrika|yaprak
+Zebra|çizgili|siyah|beyaz|at|Afrika
+Maymun|muz|ağaç|zıplamak|kuyruk|orman
+Ayı|kahverengi|bal|kış uykusu|büyük|orman
+Panda|siyah|beyaz|bambu|Çin|ayı
+Tavşan|havuç|kulak|zıplamak|beyaz|tüy
+Kaplumbağa|kabuk|yavaş|deniz|sürüngen|yaşlı
+Yılan|sürünmek|zehir|tıslamak|uzun|deri
+Kurbağa|vıraklamak|zıplamak|göl|yeşil|prens
+Kelebek|kanat|renkli|tırtıl|uçmak|çiçek
+Arı|bal|vızıldamak|iğne|kovan|çiçek
+Karınca|küçük|çalışkan|yuva|şeker|koloni
+Sivrisinek|ısırmak|vızıltı|yaz|kaşıntı|kan
+Örümcek|ağ|sekiz|bacak|böcek|tavan
+Yunus|deniz|akıllı|zıplamak|memeli|gösteri
+Balina|büyük|okyanus|memeli|su püskürtmek|mavi
+Köpekbalığı|diş|deniz|tehlikeli|yüzgeç|av
+Ahtapot|sekiz|kol|deniz|mürekkep|vantuz
+Penguen|buz|kutup|siyah|beyaz|uçamayan
+Kartal|kuş|yükseklik|pençe|av|kanat
+Baykuş|gece|kuş|göz|bilge|hu hu
+Papağan|konuşmak|renkli|kuş|taklit|tüy
+Güvercin|kuş|meydan|barış|mektup|gri
+Leylek|bebek|uzun|bacak|yuva|göç
+Sincap|ağaç|fındık|kuyruk|kemirgen|zıplamak
+Fare|peynir|kedi|kemirgen|küçük|kuyruk
+Kirpi|diken|top|küçük|gece|elma
+Tilki|kurnaz|kuyruk|turuncu|orman|tavuk
+Kurt|ulumak|sürü|orman|vahşi|ay
+Geyik|boynuz|orman|Noel|hızlı|av
+Dinozor|soyu tükenmiş|büyük|fosil|sürüngen|T-Rex
+Ejderha|ateş|masal|kanat|uçmak|pul
+Doktor|hastane|hasta|ilaç|muayene|beyaz önlük
+Hemşire|hastane|iğne|doktor|bakım|hasta
+Öğretmen|okul|öğrenci|ders|sınıf|tahta
+Öğrenci|okul|ders|öğretmen|sınav|çanta
+Polis|suç|hırsız|üniforma|karakol|düdük
+Asker|vatan|üniforma|kışla|nöbet|tüfek
+İtfaiyeci|yangın|su|hortum|kırmızı|merdiven
+Aşçı|yemek|mutfak|şef|tencere|lokanta
+Garson|lokanta|sipariş|servis|bahşiş|tepsi
+Pilot|uçak|kokpit|uçmak|kaptan|havalimanı
+Kaptan|gemi|deniz|dümen|şapka|tayfa
+Şoför|araba|direksiyon|otobüs|sürmek|yol
+Berber|saç|tıraş|makas|sakal|ayna
+Terzi|dikiş|kumaş|makas|ölçü|elbise
+Fırıncı|ekmek|hamur|un|sabah|somun
+Kasap|et|bıçak|dükkan|kıyma|tezgah
+Çiftçi|tarla|traktör|ekin|köy|hasat
+Balıkçı|olta|ağ|tekne|deniz|liman
+Ressam|resim|fırça|boya|tuval|sanat
+Şarkıcı|ses|sahne|mikrofon|konser|albüm
+Oyuncu|film|dizi|rol|sahne|kamera
+Yazar|kitap|kalem|roman|yazmak|şiir
+Mühendis|proje|hesap|inşaat|bilgisayar|fakülte
+Avukat|mahkeme|dava|hukuk|savunma|hakim
+Hakim|mahkeme|karar|tokmak|dava|adalet
+Dişçi|diş|çürük|dolgu|ağız|ağrı
+Eczacı|ilaç|reçete|eczane|doktor|kutu
+Postacı|mektup|kargo|zarf|dağıtmak|çanta
+Bekçi|gece|düdük|mahalle|nöbet|güvenlik
+Astronot|uzay|roket|ay|kask|yerçekimi
+Palyaço|sirk|kırmızı burun|güldürmek|makyaj|şaka
+Sihirbaz|şapka|tavşan|numara|değnek|gösteri
+Dedektif|ipucu|suç|büyüteç|çözmek|Sherlock
+Araba|tekerlek|sürmek|direksiyon|benzin|yol
+Otobüs|yolcu|durak|şoför|bilet|şehir içi
+Tren|ray|vagon|istasyon|lokomotif|yolculuk
+Uçak|kanat|havalimanı|pilot|uçmak|bilet
+Gemi|deniz|liman|kaptan|büyük|yolcu
+Bisiklet|pedal|tekerlek|zincir|sürmek|iki
+Motosiklet|kask|iki tekerlek|hız|motor|sürmek
+Taksi|sarı|şoför|müşteri|yolcu|durak
+Metro|yer altı|tren|istasyon|şehir|ray
+Helikopter|pervane|uçmak|pilot|iniş|hava
+Kamyon|yük|büyük|şoför|tır|taşımak
+Traktör|tarla|çiftçi|römork|köy|tekerlek
+Ambulans|hastane|siren|acil|hasta|112
+Roket|uzay|fırlatmak|ateş|astronot|hız
+Kaykay|tekerlek|tahta|kaymak|sokak|akrobasi
+Paten|tekerlek|buz|kaymak|ayakkabı|pist
+Trafik ışığı|kırmızı|yeşil|sarı|durmak|kavşak
+Köprü|nehir|geçmek|Boğaz|üst|bağlamak
+Tünel|karanlık|dağ|yol|altından|geçit
+Benzin|yakıt|araba|istasyon|depo|litre
+Havalimanı|uçak|bavul|pasaport|uçuş|terminal
+Pasaport|yurt dışı|kimlik|vize|havalimanı|damga
+Bavul|tatil|eşya|tekerlekli|yolculuk|valiz
+Bilet|otobüs|sinema|koltuk|almak|gişe
+Harita|yol|ülke|şehir|kağıt|konum
+Pusula|yön|kuzey|iğne|kaybolmak|mıknatıs
+Telefon|aramak|konuşmak|numara|cep|mesaj
+Bilgisayar|ekran|klavye|fare|internet|yazılım
+Televizyon|kanal|kumanda|dizi|izlemek|ekran
+Kumanda|televizyon|düğme|pil|kanal|uzaktan
+Kulaklık|müzik|dinlemek|ses|kablo|telefon
+Kamera|fotoğraf|çekmek|video|lens|objektif
+Saat|zaman|akrep|yelkovan|kol|dakika
+Alarm|uyanmak|sabah|zil|saat|ertelemek
+Şarj|pil|telefon|kablo|priz|batarya
+İnternet|web|bağlantı|wifi|site|online
+Mesaj|yazmak|telefon|göndermek|sms|cevap
+Selfie|fotoğraf|kendi|telefon|poz|kamera
+Robot|makine|yapay zeka|metal|programlamak|insan
+Pil|enerji|şarj|kumanda|bitmek|elektrik
+Ampul|ışık|elektrik|lamba|Edison|yanmak
+Buzdolabı mıknatısı|kapı|süs|yapışmak|hatıra|metal
+Çamaşır makinesi|yıkamak|kıyafet|deterjan|tambur|sıkma
+Ütü|kıyafet|kırışık|sıcak|buhar|masa
+Süpürge|toz|elektrikli|temizlik|halı|çekmek
+Fön makinesi|saç|kurutmak|sıcak|hava|banyo
+Diş fırçası|diş|macun|sabah|akşam|fırçalamak
+Sabun|el|yıkamak|köpük|temizlik|banyo
+Havlu|kurulanmak|banyo|pamuk|ıslak|plaj
+Şampuan|saç|yıkamak|köpük|banyo|şişe
+Ayna|yansıma|bakmak|cam|banyo|görüntü
+Tarak|saç|taramak|diş|fırça|banyo
+Makas|kesmek|kağıt|saç|iki|keskin
+Kalem|yazmak|kurşun|silgi|defter|uç
+Silgi|silmek|kalem|hata|lastik|kağıt
+Defter|yazmak|sayfa|okul|kalem|not
+Kitap|okumak|sayfa|yazar|kütüphane|roman
+Çanta|okul|taşımak|sırt|kol|fermuar
+Tahta|okul|tebeşir|öğretmen|sınıf|yazmak
+Sınav|okul|soru|not|çalışmak|kopya
+Karne|okul|not|dönem|tatil|öğretmen
+Teneffüs|okul|zil|ara|bahçe|ders
+Ödev|okul|ev|öğretmen|yapmak|ders
+Kütüphane|kitap|okumak|sessiz|ödünç|raf
+Üniversite|okul|öğrenci|fakülte|kampüs|diploma
+Diploma|mezuniyet|okul|belge|kep|üniversite
+Matematik|sayı|ders|toplama|problem|hesap
+Tarih|ders|geçmiş|savaş|yıl|olay
+Coğrafya|harita|ders|ülke|dağ|iklim
+Müzik|şarkı|nota|çalmak|dinlemek|ses
+Resim|boya|çizmek|fırça|tablo|sanat
+Futbol|top|gol|kale|maç|takım
+Basketbol|pota|top|smaç|sayı|uzun
+Voleybol|file|top|smaç|set|plaj
+Tenis|raket|top|kort|file|set
+Yüzme|havuz|su|kulaç|mayo|deniz
+Satranç|şah|vezir|tahta|mat|piyon
+Tavla|zar|pul|şeş beş|mars|tahta
+Okey|taş|ıstaka|dört|çift|kafe
+Bowling|lobut|top|devirmek|pist|strike
+Kayak|kar|dağ|kaymak|baton|kış
+Güreş|yağ|er meydanı|kıspet|minder|pehlivan
+Boks|eldiven|yumruk|ring|nakavt|maç
+Koşu|maraton|hız|atletizm|parkur|ayakkabı
+Olimpiyat|madalya|altın|spor|oyunlar|halka
+Madalya|altın|gümüş|bronz|kazanmak|kürsü
+Kupa|şampiyon|kazanmak|altın|turnuva|kaldırmak
+Hakem|maç|düdük|kart|kural|kırmızı
+Kaleci|eldiven|gol|futbol|kurtarmak|file
+Penaltı|futbol|gol|kaleci|vuruş|nokta
+Stadyum|maç|tribün|seyirci|futbol|büyük
+Taraftar|takım|tribün|tezahürat|forma|maç
+Forma|takım|numara|tişört|futbol|renk
+Sirk|palyaço|çadır|akrobat|gösteri|hayvan
+Lunapark|dönme dolap|eğlence|oyuncak|bilet|hız treni
+Salıncak|park|sallanmak|çocuk|ip|oturmak
+Kaydırak|park|kaymak|çocuk|merdiven|aşağı
+Uçurtma|rüzgar|ip|uçmak|gökyüzü|kağıt
+Balon|şişirmek|patlamak|doğum günü|hava|renkli
+Oyuncak|çocuk|oynamak|bebek|araba|kutu
+Doğum günü|pasta|mum|hediye|yaş|parti
+Düğün|gelin|damat|nikah|halay|davet
+Bayram|şeker|el öpmek|tatil|harçlık|ziyaret
+Yılbaşı|aralık|piyango|gece yarısı|kutlama|ağaç
+Tatil|izin|deniz|otel|yaz|dinlenmek
+Piknik|çimen|örtü|mangal|doğa|sepet
+Kamp|çadır|ateş|doğa|uyku tulumu|orman
+Mangal|kömür|et|ızgara|ateş|piknik
+Konser|şarkıcı|sahne|müzik|bilet|seyirci
+Sinema|film|perde|patlamış mısır|bilet|salon
+Tiyatro|sahne|oyuncu|perde|seyirci|alkış
+Müze|tarihi|eser|sergi|ziyaret|bilet
+Hastane|doktor|ameliyat|acil|hemşire|sağlık
+Eczane|ilaç|eczacı|reçete|nöbetçi|kutu
+Banka|para|hesap|kredi|faiz|şube
+Market|alışveriş|sepet|kasa|ürün|reyon
+Pazar|sebze|meyve|tezgah|satıcı|hafta
+Kuaför|saç|boya|fön|makas|kadın
+Postane|mektup|kargo|pul|zarf|gönder
+Otel|oda|tatil|resepsiyon|konaklamak|yatak
+Lokanta|yemek|garson|menü|masa|hesap
+Kafe|kahve|oturmak|arkadaş|masa|tatlı
+Park|ağaç|bank|çocuk|yürüyüş|salıncak
+Okul|öğrenci|öğretmen|ders|sınıf|teneffüs
+Cami|minare|ezan|kubbe|namaz|cemaat
+Saray|kral|padişah|büyük|tarihi|Topkapı
+Kale|sur|taş|savunma|kule|tarihi
+Fener|deniz|ışık|kule|gemi|gece
+Çeşme|su|musluk|tarihi|içmek|meydan
+Havuz|yüzmek|su|mavi|otel|dalış
+Hamam|kese|köpük|sıcak|göbek taşı|tellak
+Köy|kır|tarla|muhtar|hayvan|şehir
+Şehir|kalabalık|bina|trafik|köy|merkez
+Apartman|daire|kat|bina|komşu|kapıcı
+Komşu|yan|ev|apartman|selam|kapı
+Anne|baba|çocuk|aile|sevgi|kadın
+Baba|anne|aile|erkek|çocuk|evlat
+Dede|nine|yaşlı|torun|baba|aile
+Nine|dede|yaşlı|torun|anneanne|aile
+Kardeş|abi|abla|aile|anne|baba
+Bebek|küçük|ağlamak|bez|emzik|beşik
+İkiz|aynı|kardeş|benzemek|iki|doğmak
+Arkadaş|dost|sevmek|birlikte|okul|samimi
+Öğle yemeği|yemek|öğlen|sofra|acıkmak|tabak
+Uyku|yatak|gece|rüya|yorgun|horlamak
+Rüya|uyku|gece|görmek|kabus|uyanmak
+Horlamak|uyku|ses|burun|gece|yatak
+Esnemek|uyku|ağız|yorgun|sabah|sıkılmak
+Hapşırmak|burun|nezle|çok yaşa|toz|mendil
+Hıçkırık|su|nefes|korkutmak|ses|durmak
+Gülmek|komik|kahkaha|mutlu|şaka|yüz
+Ağlamak|gözyaşı|üzgün|bebek|mendil|göz
+Öpücük|dudak|yanak|sevgi|öpmek|anne
+Sarılmak|kucak|sevgi|kol|özlem|sıkı
+Alkış|el|sahne|tebrik|çırpmak|seyirci
+Dans|müzik|halay|ritim|adım|düğün
+Halay|düğün|dans|mendil|davul|el ele
+Şarkı|söylemek|müzik|ses|nakarat|söz
+Davul|zurna|vurmak|ses|düğün|ramazan
+Gitar|tel|çalmak|müzik|akor|enstrüman
+Piyano|tuş|siyah|beyaz|çalmak|enstrüman
+Keman|yay|tel|çalmak|enstrüman|klasik
+Bağlama|saz|tel|türkü|çalmak|enstrüman
+Mikrofon|ses|şarkıcı|konuşmak|sahne|kablo
+Fotoğraf|çekmek|kamera|albüm|anı|poz
+Film|sinema|izlemek|oyuncu|yönetmen|perde
+Dizi|bölüm|televizyon|sezon|izlemek|oyuncu
+Masal|bir varmış|çocuk|prenses|anlatmak|uyumadan
+Prenses|kral|saray|taç|masal|kız
+Kral|taç|saray|ülke|taht|hükümdar
+Taç|kral|altın|baş|kraliçe|mücevher
+Hazine|altın|sandık|korsan|harita|define
+Korsan|gemi|hazine|göz bandı|papağan|deniz
+Uzaylı|UFO|yeşil|gezegen|Mars|yabancı
+Hayalet|ruh|beyaz|korkunç|ev|görünmez
+Vampir|kan|diş|gece|Drakula|yarasa
+Cadı|süpürge|şapka|büyü|kazan|masal
+Süper kahraman|güç|pelerin|kurtarmak|kötü|uçmak
+Kardan adam|kar|havuç|kış|şapka|atkı
+Noel Baba|hediye|sakal|kırmızı|geyik|yılbaşı
+Nazar boncuğu|göz|mavi|kem göz|cam|uğur
+Fal|kahve|fincan|kart|gelecek|bakmak
+Şans|uğur|talih|piyango|kader|zar
+Piyango|bilet|ikramiye|çekiliş|yılbaşı|kazanmak
+Para|bozuk|kağıt|cüzdan|lira|banka
+Cüzdan|para|kart|cep|deri|kimlik
+Kredi kartı|banka|ödemek|şifre|plastik|limit
+Hediye|paket|vermek|doğum günü|sürpriz|kurdele
+Sürpriz|beklenmedik|parti|hediye|şaşırmak|gizli
+Mektup|zarf|yazmak|posta|pul|göndermek
+Gazete|haber|okumak|manşet|köşe yazısı|kağıt
+Dergi|sayfa|okumak|kapak|ay|moda
+Haber|gazete|televizyon|bülten|son dakika|olay
+Hava durumu|yağmur|sıcaklık|tahmin|güneşli|spiker
+Takvim|gün|ay|yıl|tarih|yaprak
+Hafta sonu|cumartesi|pazar|tatil|dinlenmek|iş
+Pazartesi|hafta|gün|iş|başlangıç|salı
+Sabah|kahvaltı|güneş|uyanmak|erken|öğlen
+Gece|karanlık|ay|uyku|yıldız|akşam
+İstanbul|Boğaz|şehir|köprü|Galata|kalabalık
+Ankara|başkent|Anıtkabir|Kızılay|şehir|İç Anadolu
+İzmir|Ege|Kordon|şehir|boyoz|deniz
+Antalya|tatil|Akdeniz|otel|sahil|turist
+Kapadokya|balon|peri bacası|Nevşehir|kaya|Göreme
+Pamukkale|traverten|beyaz|Denizli|su|kireç
+Efes|antik|İzmir|tiyatro|Selçuk|kent
+Trabzon|Karadeniz|Uzungöl|hamsi|şehir|takım
+Rize|çay|Karadeniz|yayla|yağmur|şehir
+Van|kedi|göl|kahvaltı|Doğu|şehir
+Paris|Eyfel|Fransa|başkent|aşk|şehir
+Londra|İngiltere|Big Ben|başkent|kraliçe|şehir
+Roma|İtalya|Kolezyum|başkent|pizza|antik
+Piramit|Mısır|firavun|üçgen|çöl|Kahire
+Japonya|Tokyo|suşi|ada|Uzak Doğu|samuray
+Çin|Seddi|Pekin|kalabalık|Asya|panda
+Amerika|ABD|New York|dolar|kıta|eyalet
+Kutup|buz|soğuk|penguen|kuzey|ayı
+Afrika|kıta|safari|aslan|sıcak|çöl
+Uzay|astronot|yıldız|gezegen|roket|boşluk
+Dünya|gezegen|yuvarlak|kıta|okyanus|güneş
+Mars|kırmızı|gezegen|uzay|dünya|güneş sistemi
+Ay tutulması|gölge|dünya|güneş|gece|kırmızı
+Pazar yeri|tezgah|sebze|satıcı|kalabalık|semt
+Kapalıçarşı|İstanbul|alışveriş|dükkan|tarihi|altın
+Galata Kulesi|İstanbul|Beyoğlu|manzara|Hezarfen|yüksek
+Kız Kulesi|İstanbul|deniz|Üsküdar|efsane|ada
+Ayasofya|İstanbul|kubbe|müze|tarihi|Sultanahmet
+Topkapı Sarayı|İstanbul|padişah|Osmanlı|müze|harem
+Anıtkabir|Ankara|Atatürk|mozole|ziyaret|tören
+Boğaz Köprüsü|İstanbul|Asya|Avrupa|geçmek|asma
+Karagöz|Hacivat|gölge|perde|oyun|tasvir
+Nasreddin Hoca|fıkra|eşek|kavuk|Akşehir|göl
+Keloğlan|masal|kel|Türk|kahraman|dev
+Mehter|marş|davul|Osmanlı|asker|zurna
+Bayrak|kırmızı|direk|dalgalanmak|ay yıldız|ülke
+Milli marş|İstiklal|okul|söylemek|ayakta|tören
+Atasözü|söz|ata|öğüt|Türkçe|deyim
+Bilmece|soru|cevap|tahmin|çocuk|bil bakalım
+Tekerleme|dil|söz|hızlı|söylemek|çocuk
+Saklambaç|ebe|saymak|saklanmak|oyun|sobe
+Körebe|göz|bağlamak|ebe|oyun|yakalamak
+İp atlama|zıplamak|ip|oyun|çocuk|saymak
+Seksek|oyun|tebeşir|zıplamak|kare|taş
+Yapboz|parça|birleştirmek|resim|oyun|puzzle
+Bulmaca|kare|kelime|çözmek|gazete|soru
+Zar|altı|atmak|tavla|küp|nokta
+Kağıt|yazmak|beyaz|ağaç|sayfa|defter
+Zarf|mektup|kapatmak|pul|adres|kağıt
+Kutu|karton|koymak|paket|kapak|kargo
+Şemsiye|yağmur|açmak|ıslanmak|güneş|sap
+Gözlük|görmek|cam|göz|güneş|numara
+Şapka|baş|güneş|kafa|siperlik|giymek
+Atkı|boyun|kış|yün|sıcak|örgü
+Eldiven|el|kış|parmak|soğuk|giymek
+Mont|kış|ceket|soğuk|giymek|fermuar
+Ayakkabı|bağcık|giymek|numara|topuk|terlik
+Terlik|ev|ayak|giymek|rahat|banyo
+Çorap|ayak|ayakkabı|tek|yün|giymek
+Pijama|uyku|gece|giymek|rahat|yatak
+Elbise|kadın|giymek|kumaş|etek|moda
+Kravat|takım elbise|boyun|gömlek|düğüm|erkek
+Düğme|gömlek|dikmek|ilik|ceket|delik
+Fermuar|açmak|kapatmak|ceket|çanta|kaymak
+Mayo|yüzmek|deniz|plaj|havuz|bikini
+Saat kulesi|zaman|meydan|yüksek|çan|İzmir
+Yüzük|parmak|nişan|altın|evlilik|taş
+Kolye|boyun|takı|altın|zincir|inci
+Küpe|kulak|takı|delik|altın|çift
+Parfüm|koku|şişe|sıkmak|güzel|esans
+Makyaj|ruj|rimel|yüz|kadın|fondöten
+Ruj|dudak|kırmızı|makyaj|kadın|sürmek
+Sakal|yüz|kıl|tıraş|erkek|berber
+Bıyık|dudak|kıl|erkek|tıraş|burun
+Gözyaşı|ağlamak|göz|damla|üzgün|mendil
+Kalp|organ|sevgi|atmak|kan|aşk
+Beyin|düşünmek|kafa|akıl|organ|zeka
+Diş|ağız|çiğnemek|fırçalamak|çürük|beyaz
+Saç|baş|taramak|uzun|kısa|kuaför
+Parmak|el|beş|tırnak|ayak|işaret
+Kulak|duymak|ses|iki|küpe|baş
+Burun|koklamak|yüz|nefes|hapşırmak|delik
+Göz|görmek|bakmak|kirpik|iki|bebek
+Hafıza|hatırlamak|unutmak|beyin|akıl|anı
+Zaman|saat|geçmek|dakika|gün|yıl
+Sessizlik|ses|gürültü|sakin|duymak|konuşmamak
+Gürültü|ses|yüksek|rahatsız|kulak|sessiz
+Karanlık|ışık|gece|görmemek|siyah|korku
+Gölge|güneş|ışık|siyah|ağaç|takip
+Yansıma|ayna|su|görüntü|ışık|cam
+Mıknatıs|çekmek|metal|demir|kutup|buzdolabı
+Buz|soğuk|su|donmak|kış|erimek
+Ateş|yanmak|sıcak|alev|duman|odun
+Duman|ateş|baca|sigara|gri|yangın
+Yangın|ateş|itfaiye|alev|duman|söndürmek
+Elektrik|akım|priz|kablo|ampul|kesinti
+Su|içmek|sıvı|bardak|musluk|hayat
+Hava|nefes|oksijen|rüzgar|gökyüzü|soluk
+Toprak|bahçe|çamur|ekmek|tohum|kahverengi
+Kumbara|para|biriktirmek|domuz|bozuk|çocuk
+Saksı|çiçek|toprak|balkon|sulamak|bitki
+Termometre|ateş|derece|ölçmek|hasta|sıcaklık
